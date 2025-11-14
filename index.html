@@ -4,20 +4,97 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="menu">
-    <a href="index.html">Home</a>
-    <a href="sobre.html">Curiosidades</a>
-    <a href="diario.html">Diario de Anne Frank</a>
-    <a href="contato.html">Cadastro</a>
+    <a href="index.html">Cadastro</a>
+    <a href="inicio.html">Sobre</a>
+    <a href="curiosidades.html">Curiosidades</a>
+    <a href="">Trailer</a>
+    <a href="">Loja</a>
+
     </div>
 
-    <h1>Anne Frank</h1>
-    <h2>O que é Anne Frank</h2>
-    <h3><p>Anne frank (Anneliese Marie Frank) foi uma jovem judia da alemanha, vitima do holocausto, ela ficou mundialmente conhecida atraves do seu diario que foi escrito durante os anos em que ela e a famalia se refugiaram e se escondiam dos nazistas em um anexo secreto em Amsterdã, nele (Diario de Anne Frank ou Diario de uma jovem) ela relatava a sua vida e seus sentimentos durante a guerra. No ano de 1944 o anexo secreto foi denunciado por outro judeu que denunciou apos um nazista prometer liberdade a sua esposa, Anne Frank foi presa no campo de concentraçao de Bergen-Belsen em 1944 e foi morta em março de 1945. Seu diario foi publicado pelo seu pai, que foi o unico sobrevivente de sua familia, O diario que antes era usado so como meio de distraçao se tornou um símbolo da perseguição nazista.</p></h3>
+
+<div>
+        <form id="contato">
+        <form action="contato">
+            <fieldset>
+                <legend>Fale conosco</legend>
+                <label for="nome">Nome:</label>
+                <input id="nome" name="nome" type="text">
+
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email">
+                <label for="assunto">Assunto</label>
+                <select name="assunto" id="assunto">
+                <option value="feedback">Retorno sobre o projeto</option>
+                <option value="sugest">Sugestao para projeto</option>
+                <option value="nem-project">Novo projeto</option>
+                <option value="mensagem">Uma mensagem</option>
+                </select>
+        
+        
+                <label for="mensagem">Mensagem</label>
+                <textarea name="mensagem" id="mensagem" cols="82" rows="28"></textarea>
+                            <button type="submit"><a href="contato.html">enviar</a></button>
+                           
+            </form>
+            </fieldset>
+
+            
+        </form>
+    </div>
+    <script>
+        function validaform(){
+            const email = document.getElementById('email');
+            let emailText = email.value.trim();
+            let valido = false;
+
+            if (emailText.includes("@")){
+                valido = true;
+            } else{
+                valido = false;
+            }
+
+        let partesEmail = emailText.split("@");
+        if (partesEmail[0].length >=7 && partesEmail[0].length <= 127){
+            valido = true;
+        } else{
+            valido = false;
+        }
     
-    <script src="scripts.js"></script>
+        const nome = document.getElementById('nome');
+        let nomeText = nome.value.trim();
+        if (nome.length >= 3) {
+            console.log("nome atende ao tamanho minimo")
+            valido = true;
+
+        } else {
+            valido = false;
+         }
+
+        const textArea = document.getElementById("mensagem");
+        let textTexto = textArea.value.trim();
+        if (textTexto === ""){
+            valido = true
+        } else{
+            valido = false;
+        }
+        if (valido) {
+        alert("recebemos sua mensagem, em breve entraremos em contato")
+        }else {
+            alert("temos um erro no formulario, corrija para seguir!")
+        }
+    }
+    document.addEventListener("submit",function(e){
+            e.preventDefault();
+            validaform();
+
+        })
+    </script>
+</body>
+</html>
 </body>
 </html>
