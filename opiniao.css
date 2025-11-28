@@ -1,0 +1,107 @@
+
+/* Corpo da página */
+body {
+background-color: #121212; /* fundo escuro */
+color: #333;
+}
+
+/* Menu de navegação */
+.menu {
+    font-size: 20px;
+    background: #4e1d1d;
+    padding: 10px;
+    display: flex;
+    gap: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;}
+
+/* Botão de envio */
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ff6347;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    margin-top: 30px;
+}
+/* ===============================
+   Estilo básico do formulário
+   =============================== */
+form {
+    max-width: 1000px;           /* Largura máxima do formulário */
+    margin: 30px auto;          /* Centraliza o formulário na página e dá margem superior/inferior */
+    padding: 20px;              /* Espaçamento interno */
+    background-color: #8f0000;  /* Cor de fundo clara */
+    border-radius: 8px;         /* Bordas arredondadas */
+}
+
+/* ===============================
+   Fieldset e legend
+   =============================== */
+fieldset {
+    border: 1px solid #5e0000;     /* Borda cinza clara */
+    padding: 15px;              /* Espaço interno do fieldset */
+    border-radius: 5px;         /* Bordas arredondadas do fieldset */
+}
+
+legend {
+    font-weight: bold;          /* Texto em negrito */
+}
+
+/* ===============================
+   Labels e campos do formulário
+   =============================== */
+label {
+    display: block;             /* Faz com que cada label ocupe toda a largura */
+    margin-top: 10px;           /* Espaço acima do label */
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;                /* Campos ocupam toda a largura do formulário */
+    padding: 8px;               /* Espaço interno nos campos */
+    margin-top: 5px;            /* Espaço acima do campo em relação ao label */
+    border: 1px solid #680000;     /* Borda cinza clara */
+    border-radius: 4px;         /* Bordas arredondadas dos campos */
+}
+
+/* ===============================
+   Botão de envio
+   =============================== */
+button {
+    margin-top: 15px;           /* Espaço acima do botão */
+    padding: 20px 200px;         /* Tamanho do botão */
+    background-color: #ffaf04;     /* Cor de fundo escura */
+    color: white;               /* Cor do texto */
+    border-radius: 5px;         /* Bordas arredondadas */
+}
+
+/* Efeito hover no botão */
+button:hover {
+    background-color: #004cff;     /* Muda a cor quando o mouse passa por cima */
+}

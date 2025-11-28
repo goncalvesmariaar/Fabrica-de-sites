@@ -1,0 +1,85 @@
+/* ====== Estilo Geral ====== */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212; /* fundo escuro */
+    color: #f5f5f5; /* cor clara para o texto */
+}
+
+/* ====== Menu ====== */
+.menu {
+    background: #4e1d1d;
+    padding: 10px;
+    display: flex;
+    gap: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;}
+
+/* Títulos principais */
+h1 {
+    margin-top: 30px;
+    font-size: 2.2rem;
+    text-align: center;
+    color: #e50914;
+}
+
+/* Títulos secundários */
+h2 {
+    font-size: 1.8rem;
+    text-align: center;
+    color: #bd0000;
+}
+
+/* Curiosidades */
+.Curiosidades {
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.Curiosidades h3 {
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #2a2a2a;
+    border-radius: 5px;
+}
+
+/* ====== Elenco ====== */
+.elenco {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.elenco img {
+    margin: 20px auto;    
+    width: 1200px;          
+    height: auto;          
+    border-radius: 10px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* Lista de personagens principais */
+.principais {
+    max-width: 700px;
+    margin: 0 auto 50px auto;
+    padding: 20px;
+    background-color: #212121;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.principais h4 {
+    margin: 8px 0;
+    padding: 8px;
+}
+
+
