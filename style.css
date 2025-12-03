@@ -1,154 +1,39 @@
-body{
- background: #600000;
-    color: #ffffff;
-    font-family: 'Cinzel', serif;
-    margin: 0;
-    padding: 0;
-}
-.menu{
-    font-size: 30px;
-    align-items: center;
-    overflow: hidden;       /* garante que os itens fiquem dentro da barra */
-    padding: 10px 0;        /* espaçamento vertical */
-    text-align: center; 
-    background-color: rgb(109, 0, 0);
-}
-.menu a{
-    font-weight: bold;
+
+body {
     font-family: Arial, sans-serif;
-    float: left;
-    display: block;
-    color: aliceblue;
-    text-align: center;
-    padding: 14px 16px;
-    text-decoration: none;
-    transition: background 0.3s, transform 0.2s; 
-
-}
-.menu a:hover{
-    border-radius: 5px;     /* cantos arredondados */
-    background-color: rgb(0, 0, 0);
-    color: rgb(227, 227, 227);
-}
-#contato{
-    background-color: rgb(95, 0, 0);
-    color: rgb(232, 232, 232)81, 181, 181;
-
+    background-color: #121212;
+    color: #222;
 }
 
-#contato fieldset {
-    border: 2px solid #b30000;
-    padding: 50px;
-    width: 800px;
-    margin: 50px auto;
-    background: rgba(100, 26, 26, 0.85);
-    backdrop-filter: blur(3px);
-    border-radius: 10px;
-    box-shadow: 0 0 20px #ff0000a9;
-}
-
-#contato legend {
-    font-size: 28px;
-    font-weight: bold;
-    color: #fcf9f9;
-    text-shadow: 0 0 10px #ff0000;
-}
-
-#contato label {
-    display: block;
-    margin-top: 18px;
-    font-size: 18px;
-    letter-spacing: 1px;
-}
-
-#contato input,
-#contato select,
-#contato textarea {
-    width: 100%;
-    padding: 12px;
-    margin-top: 5px;
-    background: #b40e0e;
-    border: 1px solid #ff0000;
-    border-radius: 5px;
-    color: #ffffff;
-    font-size: 16px;
-    font-family: 'Cinzel', serif;
-    outline: none;
-    transition: 0.3s;
-}
-
-#contato button {
-    width: 100%;
-    margin-top: 25px;
-    padding: 14px;
-    background: #c80202;
-    color: #000;
-    font-weight: bold;
-    font-size: 20px;
-    font-family: 'Cinzel', serif;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    transition: 0.3s;
-    text-transform: uppercase;
-    box-shadow: 0 0 18px #961a1a;
-}
-
-#contato button:hover {
-    background: #b30000;
-    color: #fff;
-    box-shadow: 0 0 25px #ff1a1a;
-    transform: scale(1.05);
-}
-
-.Inicio{
-    align-items: center;
-    text-align: center;
-    color: rgb(223, 223, 223)71, 171, 171;
-    padding: 2px;
-    font-size: 20px;
-}
-h1{
-    box-shadow: 0 0 18px #ffae00;
-    font-size: 70px;
-    text-align: center;
-    color: rgb(223, 161, 4);
-}
-.Curiosidades{
-    color: rgb(255, 255, 255);
-    align-items: center;
-    text-align: center;
-}
-h3{
-    text-align: center;
-    font-size: 30px;
-    color: rgb(206, 206, 206);
-}
-footer{
-font-size: 30px;
-box-shadow: 0 0 25px #ff1a1a;
-text-align: center;
-color: rgb(206, 206, 206);
-}
-
-h4{
-    text-align: center;
-    font-size: 20px;
-    color: azure;
-}
-h2{ 
-    box-shadow: 0 0 18px #ffae00;
-    text-align: center;
-    font-size: 30px;
-    color: rgb(223, 161, 4);
-}
-
-.elenco{
-    align-items: center;
-}
-.principais{
-    align-items: center;
+.menu {
+    background: #4e1d1d;
+    padding: 10px;
     display: flex;
+    gap: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    color: #d60101;
+    box-shadow: #d60101;
+}
+
+
+h3{
+     text-align: center;
+    font-size: 30px;
+    color: #a30000;
 }
 img {
     display: block;        
@@ -157,6 +42,31 @@ img {
     height: auto;          
     border-radius: 10px;  
 }
-.foto1, .foto2, .foto3, .foto4, .foto5 {
+.foto1{
     text-align: center;
+}
+.foto2{
+    text-align: center;
+}
+.foto3{
+    text-align: center;
+}
+.foto4{
+   text-align: center;
+}
+.foto5{
+    text-align: center;
+}
+footer {
+     text-align: center;
+     color: brown;
+     box-shadow: #ffffff;
+}
+p{
+    margin-bottom: 15px;
+    padding: 15px;
+    background-color: #2a2a2a;
+    color: #a30000;
+    font-size: 20px;
+    border-radius: 5px;
 }

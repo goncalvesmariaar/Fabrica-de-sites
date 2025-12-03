@@ -8,46 +8,112 @@
 </head>
 <body>
     <div class="menu">
-    <a href="index.html">home</a>
-    <a href="curiosidades.html">Sobre</a>
-    <a href="opiniao.html">Opiniao</a>    <a href="https://youtu.be/Wb3kaP580kA?si=XRePpyHpN_XFlnP5">Trailer</a>
+    <a href="index.html">Home</a>
+    <a href="inicio.html">Temporadas</a>
+    <a href="curiosidades.html">Sobre</a>    
+    <a href="https://youtu.be/Wb3kaP580kA?si=XRePpyHpN_XFlnP5">Trailer</a>
     <a href="https://www.netflix.shop/en-br/collections/stranger-things?srsltid=AfmBOorW7cvvbqYEkn9fGiesO9HnoT7tqN0o0viB2lhVMdA8vZISI3gt">Loja</a>
 
     </div>
 
-
-<div>
-        <form id="contato">
-        <form action="contato">
+    <div class="fildeset">
+        <form action="">
             <fieldset>
-                <legend>Fale conosco</legend>
-                <label for="nome">Nome:</label>
-                <input id="nome" name="nome" type="text">
+                <div class="name">
+                    <strong>
+                        <h2>Contato conosco</h2>
+                    </strong>
+                    <label for="Nome">Nome</label>
+                    <input placeholder="Nome" id="nome" name="nome" type="text">
 
-                <label for="email">E-mail</label>
-                <input id="email" name="email" type="email">
-                <label for="assunto">Assunto</label>
-                <select name="assunto" id="assunto">
-                <option value="feedback">Retorno sobre o projeto</option>
-                <option value="sugest">Sugestao para projeto</option>
-                <option value="nem-project">Novo projeto</option>
-                <option value="mensagem">Uma mensagem</option>
-                </select>
-        
-        
-                <label for="mensagem">Mensagem</label>
-                <textarea name="mensagem" id="mensagem" cols="82" rows="28"></textarea>
-                            <button type="submit"><a href="inicio.html">enviar</a></button>
-                           
-            </form>
-            </fieldset>
+                </div>
+                <br>
+                <div class="email">
+                    <label for="email">e-mail</label>
+                    <input placeholder="e-mail" id="email" name="email" type="email">
+                    <br>
+                </div>
+                <br>
+                <div class="assunto">
+                    <label for="assunto">Assunto</label>
+                    <select name="assunto" id="assunto">
+                        <option value="feedback">Retorno sobre o projeto</option>
+                        <option value="sugest">Sujestão para o projeto</option>
+                        <option value="new-project">Novo projeto</option>
+                        <option value="mensagem">Uma mensagem</option>
+                    </select>
+                    <br>
+                </div>
+                <br>
+                <div class="mensagem">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea placeholder="Mensagem" name="mensagem" id="mensagem" cols="82" rows="20"></textarea>
+                    <br>
+                </div>
 
-            
+            </fieldset><br>
+            <button class="botao" type="submit">Enviar</button>
+
         </form>
-    </div>
 
-    <footer> Desenvolvido por Maria </footer>
+    </div>
+    <script>
+        function validaForm() {
+            const email = document.getElementById('email')
+            let emailText = email.value.trim();
+            let valido = false;
+
+            if (emailText.includes("@")) {
+                console.log("Achei @!")
+                valido = true;
+
+            } else {
+                valido = false
+            }
+            let partesEmail = emailText.split("@");
+            if (partesEmail[0].length >= 7 && partesEmail[0].length <= 127) {
+                console.log("o tamanho entre 7 e 127");
+                valido = true;
+            } else {
+                valido = false
+            }
+
+            const nome = document.getElementById("nome");
+            let nomeText = nome.value.trim();
+            if (nome.length >= 3) {
+                console.log("Nome atende ao tamanho minimo")
+                valido = true
+            } else {
+                valido = false
+            }
+
+            const textArea = document.getElementById("mensagem");
+            let textTexto = textArea.value.trim();
+            if (textTexto !== "") {
+                console.log("Texto não pode ser vazio!")
+                valido = true
+            } else {
+                valido = false
+            }
+            
+
+            if (valido) {
+                alert("recebemos sua mensagem ")
+            }
+            else {
+                alert("temos um erro no formulario, corrija para seguir!")
+            }
+
+
+        }
+        document.addEventListener("submit", function (e) {
+            e.preventDefault();
+            validaForm();
+        })
+    </script>
+<br><br><br>
+     <footer>@Desenvolvido por Maria</footer>
+
 </body>
-</html>
-</body>
-</html>
+
+</html

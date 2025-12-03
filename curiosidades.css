@@ -82,4 +82,8 @@ h2 {
     padding: 8px;
 }
 
-
+footer {
+     text-align: center;
+     color: brown;
+     box-shadow: #ffffff;
+}
